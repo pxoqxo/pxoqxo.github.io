@@ -40,3 +40,44 @@ a:hover, a:active {
     color: #229955;
     text-decoration: underline dotted;
 }
+.wd-box {
+    border: 3px solid #222222;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.wd-box .wd-item-name {
+    font-size: 20px;
+    text-align: left;
+    margin: auto;
+}
+.wd-box .wd-item-description {
+    text-align: left;
+    margin: auto auto 1em auto;
+}
+.wd-box .wd-item-topics {
+    text-align: left;
+    margin: auto auto 1em auto;
+}
+.wd-box .wd-item-button {
+    color: #ffffff;
+    background-color: #222222;
+    border: 3px solid #222222;
+    border-radius: 5px;
+    text-decoration: none;
+    padding:3px 10px;
+    margin:15px auto 5px auto;
+    display:block;
+    cursor: default;
+    user-select: none;
+}
+.wd-box .wd-item-button:hover {
+    color: #222222;
+    background-color: #ffffff;
+}
+.wd-box .wd-item-button:active {
+    background-color: #dddddd;
+}
+.wd-box .wd-item-date {
+    margin: auto;
+}
